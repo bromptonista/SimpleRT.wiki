@@ -7,5 +7,5 @@ About 100 MBit/s, which is strange, I thought it would be much more.
 * ********MTP protocol doesn't work on linux. Can I transmit files to android device using this tool?********
 Indeed. Just run a file transfer server (ftp/samba/etc) on android side, and connect to it using 10.10.10.2 ip.
 
-* ********Why is Windows not supported? ********
+* ********Why is Windows not supported?********
 I have small experience in Windows programming. I'd like to support it, but have have not much free time for research. Maybe somebody from open source community will be doing this work.
